@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<link rel="stylesheet" href="bakery.css">
+<title>Contact - SweetCrust Bakery</title>
+</head>
+<body>
+<div class="container">
+  <header>
+    <h1>Sweet Crumbs Bakery</h1>
+    <nav>
+      <a href="bakery.html">Home</a>
+      <a href="menu.html">Menu</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h2>Freshly Baked Everyday</h2>
+    <p>Cakes, bread, and pastries made with love.</p>
+  </section>
+
+  <div class="mycard">
+    <h2>Contact Us</h2>
+    <form id="form" method="post" enctype="text/plain">
+      <label for="name">Your Name</label>
+      <input id="name" name="name" type="text" required><br><br>
+
+      <label for="email">Email</label>
+      <input id="email" name="email" type="email" required><br> <br>
+
+      <label for="message">Message</label>
+      <textarea id="message" name="message" rows="4" required></textarea>
+
+      <button type="submit">Send</button>
+    </form>
+    <p class="muted"><br>Visit us: 12 Market Lane, Nairobi<br>Phone: 0722 000 000</p>
+  </div>
+
+  <footer>
+    <p>© 2025 Sweet Crumbs Bakery</p>
+  </footer>
+</div>
+
+<!-- Toast Notification -->
+<div id="toast"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
